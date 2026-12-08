@@ -1,0 +1,46 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exhibitions>
+
+    <exhibition id="E01">
+        <name>Ancient History</name>
+        <category>History</category>
+        <price>200</price>
+        <duration>60 Minutes</duration>
+        <description>Discover ancient civilizations and historical artifacts.</description>
+    </exhibition>
+
+    <exhibition id="E02">
+        <name>Modern Art</name>
+        <category>Art</category>
+        <price>150</price>
+        <duration>45 Minutes</duration>
+        <description>Explore creative paintings and modern artworks.</description>
+    </exhibition>
+
+    <exhibition id="E03">
+        <name>Science and Space</name>
+        <category>Science</category>
+        <price>180</price>
+        <duration>50 Minutes</duration>
+        <description>Explore space, planets and scientific discoveries.</description>
+    </exhibition>
+
+    <exhibition id="E04">
+        <name>Indian Heritage</name>
+        <category>Culture</category>
+        <price>120</price>
+        <duration>40 Minutes</duration>
+        <description>Experience India's rich culture and heritage.</description>
+    </exhibition>
+
+    <exhibition id="E05">
+        <name>World of Dinosaurs</name>
+        <category>Science</category>
+        <price>250</price>
+        <duration>55 Minutes</duration>
+        <description>Discover prehistoric creatures and fossils.</description>
+    </exhibition>
+
+</exhibitions>

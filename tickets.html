@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Categories | MUSEORA</title>
+    <link rel="stylesheet" href="stylle.css">
+    <script src="java.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+
+        <a href="museum.html" class="logo">🏛 MUSEORA | Digital Museum</a>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="museum.html">Home</a></li>
+            <li><a href="exhibitions.html">Exhibitions</a></li>
+            <li><a href="tickets.html" class="active">Tickets</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <span class="eyebrow">RESERVE YOUR EXPERIENCE</span>
+        <h1>Book Your Tickets</h1>
+        <p>Select your exhibition and calculate your ticket price.</p>
+    </section>
+
+    <section class="container">
+
+        <div class="section-title">
+            <h2>Ticket Reservation</h2>
+            <p>Your journey into art, history and culture begins here.</p>
+        </div>
+
+        <div class="form-card">
+
+            <form id="ticketForm">
+                <div class="form-group">
+                    <label for="exhibitionSelect">
+                        Select Exhibition
+                    </label>
+
+                    <select id="exhibitionSelect" required>
+                        <option value="">Loading exhibitions...</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ticketCategory">
+                        Select Ticket Category
+                    </label>
+
+                    <select id="ticketCategory" required>
+                        <option value="adult">Adult</option>
+                        <option value="student">Student</option>
+                        <option value="child">Child</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Number of Visitors</label>
+
+                    <div style="display:flex; align-items:center; gap:15px;">
+
+                        <button type="button" class="btn btn-outline"
+                                id="decreaseBtn">−</button>
+
+                        <input type="number"
+                               id="visitorCount"
+                               value="1"
+                               min="1"
+                               max="20"
+                               readonly
+                               style="width:90px; text-align:center;">
+
+                        <button type="button" class="btn"
+                                id="increaseBtn">+</button>
+
+                    </div>
+
+                    <small style="color:#aaa;">
+                        Minimum 1 and maximum 20 visitors.
+                    </small>
+                </div>
+
+                <h3 class="gold" style="margin:25px 0 15px;">
+                    Ticket Price List
+                </h3>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Adult</td>
+                                <td>100% of exhibition price</td>
+                            </tr>
+
+                            <tr>
+                                <td>Student</td>
+                                <td>50% of exhibition price</td>
+                            </tr>
+
+                            <tr>
+                                <td>Child</td>
+                                <td>25% of exhibition price</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Price Summary -->
+
+                <div class="summary">
+
+                    <h3 class="gold">Booking Summary</h3>
+
+                    <div class="summary-row">
+                        <span>Exhibition</span>
+                        <span id="summaryExhibition">Not selected</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Ticket Category</span>
+                        <span id="summaryCategory">Adult</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Price Per Person</span>
+                        <span id="summaryPrice">₹0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Number of Visitors</span>
+                        <span id="summaryVisitors">1</span>
+                    </div>
+
+                    <div class="summary-row total-price">
+                        <span>Total Amount</span>
+                        <span id="totalAmount">₹0</span>
+                    </div>
+
+                </div>
+
+                <p id="ticketMessage" class="message"
+                   aria-live="polite"></p>
+
+                <button type="submit" class="btn"
+                        style="width:100%;">
+                    Proceed to Booking →
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>MUSEORA |DIGITAL MUSEUM</h3>
+    <p>Discover. Explore. Experience.</p>
+    <p>© <span id="year">2026</span>MUSEORA| Digital Museum. All Rights Reserved.</p>
+</footer>
+</body>
+</html>  

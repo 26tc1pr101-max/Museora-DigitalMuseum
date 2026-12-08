@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exhibitions | MUSEORA</title>
+    <link rel="stylesheet" href="stylle.css">
+    <script src="java.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav>
+    <a href="museum.html" class="logo">
+            🏛 MUSEORA | Digital Museum
+        </a>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="museum.html">Home</a></li>
+            <li><a href="exhibitions.html" class="active">Exhibitions</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <span class="eyebrow">DISCOVER OUR COLLECTIONS</span>
+        <h1>Our Exhibitions</h1>
+        <p>Explore art, history, science and culture.</p>
+    </section>
+
+    <section class="container">
+
+        <div class="section-title">
+            <h2>Explore The Collections</h2>
+            <p>Choose your favourite exhibition and start exploring.</p>
+        </div>
+
+        <!-- Search and Filter -->
+
+        <div class="filter-bar">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search exhibitions..."
+                aria-label="Search exhibitions"
+            >
+
+            <select id="categoryFilter" aria-label="Filter by category">
+                <option value="all">All Categories</option>
+                <option value="History">History</option>
+                <option value="Art">Art</option>
+                <option value="Science">Science</option>
+                <option value="Culture">Culture</option>
+            </select>
+
+        </div>
+
+        <!-- XML Data Display -->
+
+        <div id="exhibitionGrid" class="card-grid">
+
+            <p style="color:#d6b46a;">
+                Loading exhibitions...
+            </p>
+
+        </div>
+
+        <p id="resultCount"
+           style="text-align:center; color:#aaa; margin-top:25px;">
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>MUSEORA | Digital Museum</h3>
+    <p>Discover. Explore. Experience.</p>
+    <p>© <span id="year">2026</span> MUSEORA |Digital Museum. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
